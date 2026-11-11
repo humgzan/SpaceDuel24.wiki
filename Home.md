@@ -30,9 +30,3 @@ The technical documents live with the code so their changes can be reviewed in t
 The current project is a scaffold. Its C files still need implementation before a complete firmware build.
 
 [Repository](https://github.com/humgzan/SpaceDuel24) · [README](https://github.com/humgzan/SpaceDuel24/blob/main/README.md)
-
-## Maintain these pages
-
-Review page sources under `wiki/` through the main repository. Publish the merged text in the GitHub Wiki editor.
-
-See [FAQ](https://github.com/humgzan/SpaceDuel24/wiki/FAQ) for page titles and publishing steps.

@@ -68,14 +68,18 @@ Include shared MPLAB project changes when files were added or moved. Build outpu
 
 ### Step 5. Prepare the commit message
 
-Press `Ctrl+Shift+P` and run **Conventional Commits**.
+Press `Ctrl+Shift+P` and run `Conventional Commits`. **OR**, press the GUI `circle icon` at the top of the source control panel.
 
-1. Select the type.
-2. Select the scope.
-3. Select an emoji if you want one.
-4. Enter a short English description.
+**Here are the step-by-step instructions to commit:**
 
-Review the generated title in the Source Control message box. For more detail, add a blank line and a short list.
+- Step 1/6 (Select the type): Select the type for this submission. For example, choose `feat` for a new feature, or `fix` for a bug fix. Choose docs when you only make a change to the docs directory.
+- Step 2/6 (Select the scope): Select or enter the module name corresponding to this change (e.g., `joystick`, `renderer`, `audio`, `app`, `adc`, `spi`, `board`).
+- Step 3/6 (Select a gitmoji): Choose an appropriate icon based on your preference (e.g., :sparkles: for a new feature, :bug: for a bug fix); the usual mogi's meanings are marked below each option.
+- Step 4/6 (Short description): Provide a brief, one-sentence summary of what you did (e.g., "Added interfaces for dynamic zero-point calibration and dead-zone filtering for the joystick"), then press Enter.
+- Step 5/6 (Longer description): Provide a list(use `-` at the sentence head) to give a detailed explanation or if this change involves multiple aspects (for example, modifying both code and documentation). Use `\n` to make a line break before each sentence head `-`.
+- Step 6/6 (Breaking changes): Always press Enter to skip.
+
+Review the generated title in the Source Control message box. Check the format and content here.
 
 ```text
 feat(joystick): ✨ add startup calibration and dead zone

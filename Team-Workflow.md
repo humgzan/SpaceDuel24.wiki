@@ -177,7 +177,6 @@ Use the format `type(scope): short description`. Emoji is optional.
 | `adc` | `code/drivers/adc.*` |
 | `spi` | `code/drivers/spi.*` |
 | `board` | Pins, clock, PPS, configuration bits, and shared time base |
-| `docs` | README and `docs/` |
 | `project` | Shared MPLAB X project configuration |
 
 Choose the type and scope based on the main purpose of the change.

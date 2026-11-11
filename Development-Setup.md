@@ -1,5 +1,3 @@
-# Development Setup
-
 Follow these steps once on each computer. After setup, use [Team Workflow](https://github.com/humgzan/SpaceDuel24/wiki/Team-Workflow) for daily work.
 
 ## 1. Install Git and configure your identity

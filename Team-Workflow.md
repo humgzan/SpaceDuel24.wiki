@@ -1,5 +1,3 @@
-# Team Workflow
-
 Complete [Development Setup](https://github.com/humgzan/SpaceDuel24/wiki/Development-Setup) before using this workflow.
 
 ## Daily development

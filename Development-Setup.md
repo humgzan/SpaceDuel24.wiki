@@ -81,21 +81,26 @@ You can also preview Markdown with VS Code's built-in preview using `Ctrl+Shift+
 
 We use the extension to prepare a message, then review and commit it ourselves.
 
-Open Settings with `Ctrl+,` and use these values.
+Open Settings with `Ctrl+,`, search `Conventional Commits`, and change these values.
 
 | Setting | Value |
 | --- | --- |
 | `conventionalCommits.autoCommit` | `false` |
-| `conventionalCommits.gitmoji` | `true` |
-| `conventionalCommits.promptBody` | `false` |
-| `conventionalCommits.promptFooter` | `false` |
-| `conventionalCommits.showEditor` | `false` |
-| `git.enableSmartCommit` | `false` |
-| `git.postCommitCommand` | `none` |
+| `conventionalCommits.lineBreak` | `\n` |
 
-Use the project scopes listed in Team Workflow. Add `docs` and `project` to the scope selections when needed.
+Use the project scopes listed in Team Workflow. Add more to the scope selections when needed.
 
 The available prompts can vary with extension settings and version. Use the type, scope, optional emoji, and short description prompts to build the title.
+
+**Here are the step-by-step instructions to commit:**
+
+- Step 1/6 (Select the type): Select the type for this submission. For example, choose `feat` for a new feature, or `fix` for a bug fix. Choose docs when you only make a change to the docs directory.
+- Step 2/6 (Select the scope): Select or enter the module name corresponding to this change (e.g., `joystick`, `renderer`, `audio`, `app`, `adc`, `spi`, `board`).
+- Step 3/6 (Select a gitmoji): Choose an appropriate icon based on your preference (e.g., :sparkles: for a new feature, :bug: for a bug fix); the usual mogi's meanings are marked below each option.
+- Step 4/6 (Short description): Provide a brief, one-sentence summary of what you did (e.g., "Added interfaces for dynamic zero-point calibration and dead-zone filtering for the joystick"), then press Enter.
+- Step 5/6 (Longer description): Provide a list(use `-` at the sentence head) to give a detailed explanation or if this change involves multiple aspects (for example, modifying both code and documentation). Use `\n` to make a line break before each sentence head `-`.
+- Step 6/6 (Breaking changes): Always press Enter to skip.
+- Finally, use the top-left text container to check the format and content, then enter commit to publish/ update your branch to GitHub.
 
 The repository currently defines module scopes in `.vscode/settings.json`. Check the settings above in VS Code, since the current workspace file only lists scopes.
 

@@ -204,13 +204,9 @@ Git Graph shows committed work that your checkout has received. A teammate's unc
 
 For MPLAB project XML conflicts, check that every needed source file and shared setting remains present. Open the project again and verify the logical folders.
 
-## Wiki changes
+## Update the Wiki
 
-The five page sources are kept under `wiki/` in the main repository. Review source changes through the same PR workflow. After merging, publish the changed text through the matching Wiki pages.
-
-The published Wiki has its own Git history. Saving a page records a separate Wiki commit. Changes merged into `wiki/` are ready for publication and do not publish themselves.
-
-Use the page titles listed on [Home](https://github.com/humgzan/SpaceDuel24/wiki/Home). A short edit message such as `Update branch workflow` describes the Wiki edit.
+Open the page on GitHub and select **Edit**. Update the content, check **Preview**, and enter a short edit message such as `Update branch workflow`. Select **Save page** to publish the change.
 
 ## References
 

@@ -1,5 +1,3 @@
-# Build and Program
-
 ## 1. Current project status
 
 The current repository contains the module files and MPLAB X project structure. The C files are empty placeholders, including `main.c`.

@@ -87,38 +87,19 @@ First switch to `main` and pull. A squash or rebase merge can cause Git to treat
 
 Check the PR, commits, and local work before deleting the branch another way.
 
-## What belongs in the Wiki and docs directory?
+## What belongs in the Wiki and the repository docs?
 
 | Location | Contents |
 | --- | --- |
-| Published Wiki | Setup, daily workflow, build instructions, and common problems |
-| `wiki/` in the main repository | Reviewed Markdown sources for the five Wiki pages |
+| GitHub Wiki | Development setup, team workflow, build and programming steps, and common questions |
 | `docs/architecture.md` | Module responsibilities and interface agreements |
-| `docs/resources.md` | Shared hardware assignments and resource budgets |
-| `docs/testing.md` | Test procedures and actual results |
+| `docs/resources.md` | Pin assignments, peripheral use, and resource budgets |
+| `docs/testing.md` | Test procedures and results |
 
-The technical documents are reviewed alongside the code they describe.
+Update the repository docs in the same pull request as related code or hardware changes.
 
-## How do I publish these Wiki pages?
+## How do I update a Wiki page?
 
-1. Enable Wiki and keep editing restricted to collaborators.
-2. Create `Home` in the GitHub Wiki editor and save it.
-3. Create the other pages using the titles below.
-4. Copy each corresponding Markdown source into **Page content**.
-5. Add a short **Edit message**, preview, and save.
-
-| Page title | Source in the main repository |
-| --- | --- |
-| Home | `wiki/Home.md` |
-| Development Setup | `wiki/Development-Setup.md` |
-| Team Workflow | `wiki/Team-Workflow.md` |
-| Build and Program | `wiki/Build-and-Program.md` |
-| FAQ | `wiki/FAQ.md` |
-
-Use `Create wiki home page` for the first Home edit message, or a description such as `Update setup instructions` for later changes.
-
-GitHub stores the published Wiki in its own repository. Publishing a page records a Wiki commit separately from the code repository commit.
-
-The page sources are kept in the main repository so changes can be reviewed in a PR. After merging a source change, publish the same content to its Wiki page.
+Open the page and select **Edit**. Add a short edit message, then select **Save page**. Use the page history to review earlier edits.
 
 [GitHub Wiki editing guide](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
